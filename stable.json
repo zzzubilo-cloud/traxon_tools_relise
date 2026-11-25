@@ -1,11 +1,11 @@
 {
-    "schema":  1,
-    "product":  "traxon-unified",
-    "channel":  "stable",
-    "enabled":  true,
-    "build":  2026112102,
-    "version":  "2026.11.21.2",
-    "download_url":  "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.11.21.2-protected-read-recovery/ECU_Studio_TraXon_Combined_Setup_20261121_2.exe",
-    "notes":  "Protected RU/EN. Bench-confirmed automatic recovery after adapter and TCU power interruption; full software and EEPROM copy completed. UPLOAD5 and server contracts retained.",
-    "sha256":  "e96ded06894b79a77567ee603d46244603d823b4e0f61e7541e1b63406dd6209"
+  "schema": 1,
+  "product": "traxon-unified",
+  "channel": "stable",
+  "enabled": true,
+  "build": 2026112503,
+  "version": "2026.11.25.3",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.11.25.3-eeprom-write-only/ECU_Studio_TraXon_Combined_Setup_20261125_3.exe",
+  "notes": "Protected RU/EN. One EEPROM pass when creating a backup. EEPROM writes and full cloning omit automatic EEPROM reads. Safe retry of transfer confirmation.",
+  "sha256": "a5d3681bdd5e93ac365708e324fca7de39420596987d384b4536b0f210dd0276"
 }
