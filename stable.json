@@ -3,9 +3,9 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026112503,
-  "version": "2026.11.25.3",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.11.25.3-eeprom-write-only/ECU_Studio_TraXon_Combined_Setup_20261125_3.exe",
-  "notes": "Protected RU/EN. One EEPROM pass when creating a backup. EEPROM writes and full cloning omit automatic EEPROM reads. Safe retry of transfer confirmation.",
-  "sha256": "a5d3681bdd5e93ac365708e324fca7de39420596987d384b4536b0f210dd0276"
+  "build": 2026120601,
+  "version": "2026.12.06.1",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.06.1/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Service Tool and Full Reader x86 RU/EN. Adapter checks and official driver links for Kvaser, DiaLink, Scanmatik and Jaltest. Code Flash read recovery preserved.",
+  "sha256": "9beb3058561b760c7bc930c129671a23dcfe12c0d1824334db3e2b26b0f87492"
 }
