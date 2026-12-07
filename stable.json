@@ -3,9 +3,9 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026120601,
-  "version": "2026.12.06.1",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.06.1/ECU_Studio_TraXon_Setup.exe",
-  "notes": "Service Tool and Full Reader x86 RU/EN. Adapter checks and official driver links for Kvaser, DiaLink, Scanmatik and Jaltest. Code Flash read recovery preserved.",
-  "sha256": "9beb3058561b760c7bc930c129671a23dcfe12c0d1824334db3e2b26b0f87492"
+  "build": 2026120701,
+  "version": "2026.12.07.1",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.07.1/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Service Tool and Full Reader x86 RU/EN. Single-pass EEPROM read and full backups with EEPROM for Scanmatik, DiaLink, VCI3 and Jaltest V9 USB. Read recovery and official driver links included.",
+  "sha256": "de4e15e4160b21d1a916e6389443b094adc9454aa85565b28b29641c63bfbd4a"
 }
