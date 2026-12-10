@@ -3,9 +3,9 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026120701,
-  "version": "2026.12.07.1",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.07.1/ECU_Studio_TraXon_Setup.exe",
-  "notes": "Service Tool and Full Reader x86 RU/EN. Single-pass EEPROM read and full backups with EEPROM for Scanmatik, DiaLink, VCI3 and Jaltest V9 USB. Read recovery and official driver links included.",
-  "sha256": "de4e15e4160b21d1a916e6389443b094adc9454aa85565b28b29641c63bfbd4a"
+  "build": 2026120902,
+  "version": "2026.12.09.2",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.09.2/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Protected Windows x86 RU/EN. TraXon erased F1A2 handling for reading and supported EEPROM programming, with improved identity diagnostics.",
+  "sha256": "a470a26f3c9c75289410a8abf549db614b5ebae668340ba0b9cc2f171c7cd44a"
 }
