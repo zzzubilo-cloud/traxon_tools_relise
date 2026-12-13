@@ -3,9 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026120902,
-  "version": "2026.12.09.2",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.09.2/ECU_Studio_TraXon_Setup.exe",
-  "notes": "Protected Windows x86 RU/EN. TraXon erased F1A2 handling for reading and supported EEPROM programming, with improved identity diagnostics.",
-  "sha256": "a470a26f3c9c75289410a8abf549db614b5ebae668340ba0b9cc2f171c7cd44a"
+  "build": 2026121302,
+  "version": "2026.12.13.2",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.13.2/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Раздельная запись OEM Boot, Code Flash и EEPROM. Каталог Firmware Library V4. Выбор библиотечного или собственного EEPROM для совместной записи.\nIndependent OEM Boot, Code Flash and EEPROM programming. Firmware Library V4. Optional library or customer-owned EEPROM in combined programming.",
+  "sha256": "d24c7e5b938683d764fd00af7061cdf39c21c491660ca4c7fa9d94b7d301852a",
+  "size": 27048537,
+  "release_date": "2026-12-13",
+  "notes_ru": "Раздельная запись OEM Boot, Code Flash и EEPROM. Каталог Firmware Library V4. Выбор библиотечного или собственного EEPROM для совместной записи.",
+  "notes_en": "Independent OEM Boot, Code Flash and EEPROM programming. Firmware Library V4. Optional library or customer-owned EEPROM in combined programming."
 }
