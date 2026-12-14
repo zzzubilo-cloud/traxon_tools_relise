@@ -3,13 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026121405,
-  "version": "2026.12.14.5",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.14.5/ECU_Studio_TraXon_Setup.exe",
-  "notes": "На вкладке «Функции прошивки» доступны выбор адаптера, подключение к TraXon и состояние соединения. Выбор адаптера общий для всех вкладок. После смены адаптера или переподключения программа сбрасывает предыдущую проверку N-Roll. N-Roll доступен владельцу для приёмки. Коммерческий доступ открывается для профилей, прошедших функциональную проверку на трансмиссии.\nSelect an adapter, connect to TraXon, and view connection status on the Firmware Functions tab. Adapter selection is shared across tabs. Changing the adapter or reconnecting clears the previous N-Roll check. N-Roll remains available to the owner for acceptance testing. Commercial access is enabled for profiles after functional testing on the transmission.",
-  "sha256": "10ca23f9978ae7db193cc49dd03760facdd4015a6264902dd413e3a2aaf0edf6",
-  "size": 26980814,
+  "build": 2026121406,
+  "version": "2026.12.14.6",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.14.6/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Проверка состояния N-Roll отделена от допуска к записи. Добавлены причины отказа и диагностика 6417/A13. Для обновлённого контура N-Roll требуется хотфикс CORE 2026121406.\nN-Roll state inspection is separate from programming authorization. Adds denial reasons and 6417/A13 diagnostics. The updated N-Roll workflow requires CORE hotfix 2026121406.",
+  "sha256": "80677fe9684cbedc163e1894de0033d02b9918be69ff1959a1165f10d3c83713",
+  "size": 27033282,
   "release_date": "2026-12-14",
-  "notes_ru": "На вкладке «Функции прошивки» доступны выбор адаптера, подключение к TraXon и состояние соединения. Выбор адаптера общий для всех вкладок. После смены адаптера или переподключения программа сбрасывает предыдущую проверку N-Roll. N-Roll доступен владельцу для приёмки. Коммерческий доступ открывается для профилей, прошедших функциональную проверку на трансмиссии.",
-  "notes_en": "Select an adapter, connect to TraXon, and view connection status on the Firmware Functions tab. Adapter selection is shared across tabs. Changing the adapter or reconnecting clears the previous N-Roll check. N-Roll remains available to the owner for acceptance testing. Commercial access is enabled for profiles after functional testing on the transmission."
+  "notes_ru": "Проверка состояния N-Roll отделена от допуска к записи. Добавлены причины отказа и диагностика 6417/A13. Для обновлённого контура N-Roll требуется хотфикс CORE 2026121406.",
+  "notes_en": "N-Roll state inspection is separate from programming authorization. Adds denial reasons and 6417/A13 diagnostics. The updated N-Roll workflow requires CORE hotfix 2026121406."
 }
