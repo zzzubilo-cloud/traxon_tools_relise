@@ -3,13 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026121406,
-  "version": "2026.12.14.6",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.14.6/ECU_Studio_TraXon_Setup.exe",
-  "notes": "Проверка состояния N-Roll отделена от допуска к записи. Добавлены причины отказа и диагностика 6417/A13. Для обновлённого контура N-Roll требуется хотфикс CORE 2026121406.\nN-Roll state inspection is separate from programming authorization. Adds denial reasons and 6417/A13 diagnostics. The updated N-Roll workflow requires CORE hotfix 2026121406.",
-  "sha256": "80677fe9684cbedc163e1894de0033d02b9918be69ff1959a1165f10d3c83713",
-  "size": 27033282,
-  "release_date": "2026-12-14",
-  "notes_ru": "Проверка состояния N-Roll отделена от допуска к записи. Добавлены причины отказа и диагностика 6417/A13. Для обновлённого контура N-Roll требуется хотфикс CORE 2026121406.",
-  "notes_en": "N-Roll state inspection is separate from programming authorization. Adds denial reasons and 6417/A13 diagnostics. The updated N-Roll workflow requires CORE hotfix 2026121406."
+  "build": 2026121502,
+  "version": "2026.12.15.2",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.15.2/ECU_Studio_TraXon_Setup.exe",
+  "notes": "Исправлен полный клон пустых TCU при отсутствующих или несовпадающих программных идентификаторах. Полный клон из библиотеки доступен для бессрочных лицензий при наличии операции. Сохранены авторизация, контроль целостности и подтверждения UDS.\nFixed full cloning of blank TCUs with missing or mismatched software identifiers. Full cloning from the library is available to perpetual licenses when the operation is available. Authorization, integrity checks, and UDS confirmations remain in place.",
+  "sha256": "491b5d8a1cfb09094d97e877f490528cf89d63c7093fde568b02b6170c0f3d48",
+  "size": 27078463,
+  "release_date": "2026-12-15",
+  "notes_ru": "Исправлен полный клон пустых TCU при отсутствующих или несовпадающих программных идентификаторах. Полный клон из библиотеки доступен для бессрочных лицензий при наличии операции. Сохранены авторизация, контроль целостности и подтверждения UDS.",
+  "notes_en": "Fixed full cloning of blank TCUs with missing or mismatched software identifiers. Full cloning from the library is available to perpetual licenses when the operation is available. Authorization, integrity checks, and UDS confirmations remain in place."
 }
