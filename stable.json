@@ -1,15 +1,15 @@
 {
-  "schema": 1,
-  "product": "traxon-unified",
-  "channel": "stable",
-  "enabled": true,
-  "build": 2026121502,
-  "version": "2026.12.15.2",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.15.2/ECU_Studio_TraXon_Setup.exe",
-  "notes": "Исправлен полный клон пустых TCU при отсутствующих или несовпадающих программных идентификаторах. Полный клон из библиотеки доступен для бессрочных лицензий при наличии операции. Сохранены авторизация, контроль целостности и подтверждения UDS.\nFixed full cloning of blank TCUs with missing or mismatched software identifiers. Full cloning from the library is available to perpetual licenses when the operation is available. Authorization, integrity checks, and UDS confirmations remain in place.",
-  "sha256": "491b5d8a1cfb09094d97e877f490528cf89d63c7093fde568b02b6170c0f3d48",
-  "size": 27078463,
-  "release_date": "2026-12-15",
-  "notes_ru": "Исправлен полный клон пустых TCU при отсутствующих или несовпадающих программных идентификаторах. Полный клон из библиотеки доступен для бессрочных лицензий при наличии операции. Сохранены авторизация, контроль целостности и подтверждения UDS.",
-  "notes_en": "Fixed full cloning of blank TCUs with missing or mismatched software identifiers. Full cloning from the library is available to perpetual licenses when the operation is available. Authorization, integrity checks, and UDS confirmations remain in place."
+    "schema":  1,
+    "product":  "traxon-unified",
+    "channel":  "stable",
+    "enabled":  true,
+    "build":  2026121601,
+    "version":  "2026.12.16.1",
+    "download_url":  "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.16.1/ECU_Studio_TraXon_Setup.exe",
+    "notes":  "Identity Contract V2: устранена обязательность дополнительных диагностических идентификаторов, улучшены чтение, N-Roll, EEPROM, раздельное программирование и Full Reader.\nIdentity Contract V2: removed mandatory auxiliary diagnostic identifiers and improved protected reading, N-Roll, EEPROM, component programming and Full Reader.",
+    "sha256":  "410636240545da8a5db1bed941f6468b9e6662ed91c1b74cf4de606f38212d4b",
+    "size":  26970103,
+    "release_date":  "2026-12-16",
+    "notes_ru":  "Identity Contract V2: устранена обязательность дополнительных диагностических идентификаторов, улучшены чтение, N-Roll, EEPROM, раздельное программирование и Full Reader.",
+    "notes_en":  "Identity Contract V2: removed mandatory auxiliary diagnostic identifiers and improved protected reading, N-Roll, EEPROM, component programming and Full Reader."
 }
