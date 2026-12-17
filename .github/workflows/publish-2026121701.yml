@@ -1,0 +1,45 @@
+name: Publish verified TraXon 2026.12.17.1
+on:
+  push:
+    branches: ['ops/publish-2026121701']
+    paths: ['.github/workflows/publish-2026121701.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'zzzubilo-cloud/traxon_tools_relise'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify the two existing assets and publish this release only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="zzzubilo-cloud/traxon_tools_relise"
+          rel="repos/$repo/releases/486216943"
+          tag=v2026.12.17.1
+          exe=ECU_Studio_TraXon_Setup.exe
+          sha=2e9de1895244b6eaace12c4225a60f44a72a42313f2574f33d6ac462566959ef
+          test "$(gh api "repos/$repo/contents/stable.json?ref=main" --jq .sha)" = "65f0ecd180a4ca6e4fed26a283547a8b319ac831"
+          test "$(gh api "repos/$repo/releases/latest" --jq .tag_name)" = v2026.12.16.1
+          gh api "$rel" > release.json
+          jq -e --arg tag "$tag" --arg exe "$exe" --arg sha "$sha" '
+            .tag_name == $tag and .draft and (.prerelease == false) and .target_commitish == "main" and
+            (.assets | length == 2) and all(.assets[]; .state == "uploaded") and
+            any(.assets[]; .name == $exe and .size == 27066749 and .digest == ("sha256:" + $sha)) and
+            any(.assets[]; .name == "SHA256SUMS.txt" and .digest == "sha256:e085ad79ea8bafc9f06b25f74b49e15c7a710cc0d4aa00d368f91e683cbe846f")' release.json
+          gh release download "$tag" --repo "$repo" --pattern "$exe" --pattern SHA256SUMS.txt
+          echo "$sha  $exe" | sha256sum --check
+          tr -d '\r' < SHA256SUMS.txt | sha256sum --check
+          gh api --method PATCH "$rel" -F draft=false -F prerelease=false -f make_latest=true --jq .html_url
+          test "$(gh api "repos/$repo/releases/latest" --jq .tag_name)" = "$tag"
+      - name: Check public download without credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --proto-redir '=https' --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 60 'https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.17.1/ECU_Studio_TraXon_Setup.exe' -o public.exe
+          test "$(stat -c %s public.exe)" = 27066749
+          echo "2e9de1895244b6eaace12c4225a60f44a72a42313f2574f33d6ac462566959ef  public.exe" | sha256sum --check
+          echo "PUBLIC_DOWNLOAD_VERIFIED=2026121701"
