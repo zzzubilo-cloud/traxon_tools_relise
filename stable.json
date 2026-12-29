@@ -3,13 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026122902,
-  "version": "2026.12.29.2",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.29.2/ECU_Studio_TraXon_Setup.exe",
-  "notes": "В Service Tool и Full Reader доступны пять адаптеров — DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 через Kvaser CANlib и Jaltest V9 USB. Установщик отдельно проверяет драйверы SM2 и SM3 и при необходимости показывает ссылки на их загрузку.\nService Tool and Full Reader now offer five adapter profiles for DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 via Kvaser CANlib and Jaltest V9 USB. Setup checks the SM2 and SM3 drivers separately and provides download links when needed.",
-  "sha256": "d44ee8be9d75b75a1ba975939d30fbc502cb802f5fe7a979e4edaaec49ea9095",
-  "size": 26983776,
+  "build": 2026122904,
+  "version": "2026.12.29.4",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.29.4/ECU_Studio_TraXon_Setup.exe",
+  "notes": "В Service Tool и Full Reader исправлен выбор режима полной копии. В поддерживаемом режиме сначала читается EEPROM, затем Flash. После чтения открывается окно с путём к результатам и напоминанием о перезагрузке TCU.\nService Tool and Full Reader now select the full-backup mode correctly. In the supported mode, EEPROM is read first, followed by Flash. The completion dialog shows the result folder and a reminder to restart the TCU.",
+  "sha256": "9a814141c4e9d9b9355d69817305572e33276d3ed2271d2e405fae0d99c9bcac",
+  "size": 26941337,
   "release_date": "2026-12-29",
-  "notes_ru": "В Service Tool и Full Reader доступны пять адаптеров — DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 через Kvaser CANlib и Jaltest V9 USB. Установщик отдельно проверяет драйверы SM2 и SM3 и при необходимости показывает ссылки на их загрузку.",
-  "notes_en": "Service Tool and Full Reader now offer five adapter profiles for DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 via Kvaser CANlib and Jaltest V9 USB. Setup checks the SM2 and SM3 drivers separately and provides download links when needed."
+  "notes_ru": "В Service Tool и Full Reader исправлен выбор режима полной копии. В поддерживаемом режиме сначала читается EEPROM, затем Flash. После чтения открывается окно с путём к результатам и напоминанием о перезагрузке TCU.",
+  "notes_en": "Service Tool and Full Reader now select the full-backup mode correctly. In the supported mode, EEPROM is read first, followed by Flash. The completion dialog shows the result folder and a reminder to restart the TCU."
 }
