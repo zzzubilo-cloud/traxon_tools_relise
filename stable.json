@@ -3,13 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026121701,
-  "version": "2026.12.17.1",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.17.1/ECU_Studio_TraXon_Setup.exe",
-  "notes": "N-Roll: убрано восстановление оригинального P-file; исправлен ложный отказ при обновлении авторизации. Сохранены контроль TCU, целостности и защищённая запись.\nN-Roll: removed original P-file restoration and fixed false rejection during authorization renewal. TCU, integrity and protected programming checks retained.",
-  "sha256": "2e9de1895244b6eaace12c4225a60f44a72a42313f2574f33d6ac462566959ef",
-  "size": 27066749,
-  "release_date": "2026-12-17",
-  "notes_ru": "N-Roll: убрано восстановление оригинального P-file; исправлен ложный отказ при обновлении авторизации. Сохранены контроль TCU, целостности и защищённая запись.",
-  "notes_en": "N-Roll: removed original P-file restoration and fixed false rejection during authorization renewal. TCU, integrity and protected programming checks retained."
+  "build": 2026122902,
+  "version": "2026.12.29.2",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.29.2/ECU_Studio_TraXon_Setup.exe",
+  "notes": "В Service Tool и Full Reader доступны пять адаптеров — DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 через Kvaser CANlib и Jaltest V9 USB. Установщик отдельно проверяет драйверы SM2 и SM3 и при необходимости показывает ссылки на их загрузку.\nService Tool and Full Reader now offer five adapter profiles for DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 via Kvaser CANlib and Jaltest V9 USB. Setup checks the SM2 and SM3 drivers separately and provides download links when needed.",
+  "sha256": "d44ee8be9d75b75a1ba975939d30fbc502cb802f5fe7a979e4edaaec49ea9095",
+  "size": 26983776,
+  "release_date": "2026-12-29",
+  "notes_ru": "В Service Tool и Full Reader доступны пять адаптеров — DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 через Kvaser CANlib и Jaltest V9 USB. Установщик отдельно проверяет драйверы SM2 и SM3 и при необходимости показывает ссылки на их загрузку.",
+  "notes_en": "Service Tool and Full Reader now offer five adapter profiles for DiaLink, Scanmatik SM2 USB, Scanmatik SM3 USB, Scania VCI3 via Kvaser CANlib and Jaltest V9 USB. Setup checks the SM2 and SM3 drivers separately and provides download links when needed."
 }
