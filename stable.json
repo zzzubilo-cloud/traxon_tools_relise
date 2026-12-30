@@ -3,13 +3,13 @@
   "product": "traxon-unified",
   "channel": "stable",
   "enabled": true,
-  "build": 2026122904,
-  "version": "2026.12.29.4",
-  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.29.4/ECU_Studio_TraXon_Setup.exe",
-  "notes": "В Service Tool и Full Reader исправлен выбор режима полной копии. В поддерживаемом режиме сначала читается EEPROM, затем Flash. После чтения открывается окно с путём к результатам и напоминанием о перезагрузке TCU.\nService Tool and Full Reader now select the full-backup mode correctly. In the supported mode, EEPROM is read first, followed by Flash. The completion dialog shows the result folder and a reminder to restart the TCU.",
-  "sha256": "9a814141c4e9d9b9355d69817305572e33276d3ed2271d2e405fae0d99c9bcac",
-  "size": 26941337,
-  "release_date": "2026-12-29",
-  "notes_ru": "В Service Tool и Full Reader исправлен выбор режима полной копии. В поддерживаемом режиме сначала читается EEPROM, затем Flash. После чтения открывается окно с путём к результатам и напоминанием о перезагрузке TCU.",
-  "notes_en": "Service Tool and Full Reader now select the full-backup mode correctly. In the supported mode, EEPROM is read first, followed by Flash. The completion dialog shows the result folder and a reminder to restart the TCU."
+  "build": 2026122905,
+  "version": "2026.12.29.5",
+  "download_url": "https://github.com/zzzubilo-cloud/traxon_tools_relise/releases/download/v2026.12.29.5/ECU_Studio_TraXon_Setup.exe",
+  "notes": "В Service Tool и Full Reader исправлено создание полной копии по коммерческой лицензии. Сначала читается EEPROM, затем OEM, P-file и Application. Во вкладке N-Roll обновлено чтение P-file. После чтения перезагрузите TCU перед следующей операцией.\nFixed full backups for commercial licenses in Service Tool and Full Reader. Both apps read EEPROM first, followed by OEM, P-file and Application. The N-Roll tab now uses the updated P-file reader. Restart the TCU after reading before starting another operation.",
+  "sha256": "f1ab5347fbb8f8005e76525c8d9c1f3c446234f1df3a5f1820c95de7c1e9be29",
+  "size": 26933787,
+  "release_date": "2026-12-31",
+  "notes_ru": "В Service Tool и Full Reader исправлено создание полной копии по коммерческой лицензии. Сначала читается EEPROM, затем OEM, P-file и Application. Во вкладке N-Roll обновлено чтение P-file. После чтения перезагрузите TCU перед следующей операцией.",
+  "notes_en": "Fixed full backups for commercial licenses in Service Tool and Full Reader. Both apps read EEPROM first, followed by OEM, P-file and Application. The N-Roll tab now uses the updated P-file reader. Restart the TCU after reading before starting another operation."
 }
